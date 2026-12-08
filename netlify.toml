@@ -1,0 +1,6 @@
+# Static HTML/CSS/JS site served straight from the repository root.
+# These values override the project's UI build settings.
+[build]
+  base = "/"
+  publish = "."
+  command = "echo 'Static site - no build step required'"
